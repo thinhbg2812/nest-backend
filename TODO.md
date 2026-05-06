@@ -5,7 +5,7 @@
 - [x] Project setup (`nest new`)
 - [x] Module, Controller, Service — kiến trúc cơ bản
 - [x] Dependency Injection (DI) — `@Injectable()`, `@Inject()`
-- [x] Resource generator (`nest g resource`)
+- [x] Resource generator (`nest g resource`) <!-- https://docs.nestjs.com/recipes/crud-generator#generating-a-new-resource -->
 - [ ] Providers — custom providers, `useFactory`, `useValue`, `useClass`
 - [ ] Lifecycle hooks — `onModuleInit`, `onModuleDestroy`
 

@@ -1,3 +1,4 @@
+import { Exclude } from 'class-transformer';
 import { Column, Entity, PrimaryGeneratedColumn } from 'typeorm';
 
 @Entity()
@@ -11,11 +12,15 @@ export class User {
   @Column({ nullable: false })
   lastName: string;
 
+  @Exclude()
+  @Column({ nullable: false })
+  password: string;
+
   @Column({ default: true })
   isActive: boolean;
 
-  @Column({ nullable: true })
-  email?: string;
+  @Column({ nullable: false, unique: true })
+  email: string;
 
   @Column({ nullable: true })
   phone?: string;
